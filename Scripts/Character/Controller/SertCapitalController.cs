@@ -147,7 +147,7 @@ namespace SertKapital.Character
 
             // 2. Havadaysak (Zıplıyorsak) hala eylem yapıyoruz demektir! 
             // Bu sayede havadayken stamina haksız yere dolmayacak.
-            if (_isJumping)
+            if (_isJumping || _jumpTriggered)
             {
                 isPerformingAction = true;
             }
